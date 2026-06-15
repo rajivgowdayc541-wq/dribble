@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dribbble — Discover the World's Top Designers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="16" fill="#EA4C89"/>
+          <path d="M16 4C9.373 4 4 9.373 4 16s5.373 12 12 12 12-5.373 12-12S22.627 4 16 4zm8.008 5.52a10.09 10.09 0 012.32 6.08c-.34-.07-3.74-.76-7.16-.33-.08-.18-.15-.37-.23-.55-.22-.52-.46-1.04-.71-1.55 3.78-1.54 5.5-3.76 5.78-3.65zM16 5.92c2.61 0 5.01.95 6.84 2.51-.24.27-1.8 2.33-5.44 3.71C15.65 9.2 13.8 6.8 13.52 6.44A10.12 10.12 0 0116 5.92zm-4.17.71c.27.35 2.09 2.76 3.88 6.58-4.89 1.3-9.21 1.28-9.66 1.27A10.1 10.1 0 0111.83 6.63zM5.91 16.01v-.27c.44.01 5.48.08 10.72-1.49.3.59.59 1.18.85 1.78-.13.04-.27.08-.4.12-5.42 1.75-8.3 6.53-8.55 6.97A10.09 10.09 0 015.91 16zm10.09 10.09c-2.4 0-4.62-.83-6.37-2.22.2-.41 2.5-4.87 8.47-6.93l.07-.02c1.52 3.95 2.14 7.26 2.3 8.17a10.08 10.08 0 01-4.47.99zm6.27-1.67c-.12-.71-.69-3.86-2.11-7.74 3.23-.52 6.06.33 6.42.44a10.13 10.13 0 01-4.31 7.3z" fill="white"/>
+        </svg>
+        <span class="logo-text">dribbble</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Find Designers</a></li>
+        <li><a href="#">Inspiration</a></li>
+        <li><a href="#">Learn Design</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#" class="go-pro">Go Pro</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-icon" aria-label="Search">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <a href="#" class="btn-login">Log In</a>
+        <a href="#" class="btn-signup">Sign Up</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge fade-in">
+        <span>✦ Over 3 million designers ready to hire</span>
+      </div>
+      <h1 class="hero-title fade-in delay-1">
+        The world's destination<br>for design
+      </h1>
+      <p class="hero-sub fade-in delay-2">
+        Explore millions of designs from a global community of designers. Get inspired, hire talent, and bring your creative vision to life.
+      </p>
+      <a href="#" class="btn-primary fade-in delay-3">Get Started — It's Free</a>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner" id="marqueeInner">
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Marcus Chen</p>
+            <p class="card-title">Product Designer</p>
+            <div class="card-tags"><span>Product Design</span><span>UI</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Sofia Reyes</p>
+            <p class="card-title">UX Designer</p>
+            <div class="card-tags"><span>UX</span><span>Branding</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">James Park</p>
+            <p class="card-title">Visual Designer</p>
+            <div class="card-tags"><span>UI</span><span>Motion</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Elena Moss</p>
+            <p class="card-title">Brand Designer</p>
+            <div class="card-tags"><span>Branding</span><span>Typography</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Luca Ferretti</p>
+            <p class="card-title">UI Engineer</p>
+            <div class="card-tags"><span>UI</span><span>Product Design</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Amara Osei</p>
+            <p class="card-title">Illustrator</p>
+            <div class="card-tags"><span>Illustration</span><span>UX</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Ryan Wolfe</p>
+            <p class="card-title">Motion Designer</p>
+            <div class="card-tags"><span>Motion</span><span>3D</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Mei Lin</p>
+            <p class="card-title">Product Designer</p>
+            <div class="card-tags"><span>UX</span><span>UI</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">David Kim</p>
+            <p class="card-title">UX Researcher</p>
+            <div class="card-tags"><span>UX</span><span>Research</span></div>
+          </div>
+        </div>
+
+        <div class="designer-card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=500&fit=crop&crop=face" alt="Designer" loading="lazy"/>
+          <div class="card-overlay">
+            <p class="card-name">Priya Nair</p>
+            <p class="card-title">Creative Director</p>
+            <div class="card-tags"><span>Branding</span><span>Product Design</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DISCOVER ===== -->
+  <section class="discover section-reveal">
+    <div class="container">
+      <h2 class="section-title">Explore inspiring designs</h2>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="popular">Popular</button>
+        <button class="filter-btn" data-filter="new">New</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="product">Product Design</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+      </div>
+
+      <!-- Design Grid -->
+      <div class="design-grid">
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Dashboard UI Kit</p>
+              <div class="design-meta">
+                <span>♥ 1.2k</span>
+                <span>👁 8.4k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Brand Identity System</p>
+              <div class="design-meta">
+                <span>♥ 984</span>
+                <span>👁 5.1k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Mobile App Design</p>
+              <div class="design-meta">
+                <span>♥ 2.3k</span>
+                <span>👁 12k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">E-Commerce Platform</p>
+              <div class="design-meta">
+                <span>♥ 741</span>
+                <span>👁 3.9k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Illustration Pack</p>
+              <div class="design-meta">
+                <span>♥ 3.1k</span>
+                <span>👁 18k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">SaaS Landing Page</p>
+              <div class="design-meta">
+                <span>♥ 876</span>
+                <span>👁 4.7k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Typography Poster</p>
+              <div class="design-meta">
+                <span>♥ 2.8k</span>
+                <span>👁 14k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Product Packaging</p>
+              <div class="design-meta">
+                <span>♥ 1.5k</span>
+                <span>👁 9.2k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Web App Interface</p>
+              <div class="design-meta">
+                <span>♥ 1.1k</span>
+                <span>👁 6.3k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1541462608143-67571c6738dd?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Icon Set Design</p>
+              <div class="design-meta">
+                <span>♥ 668</span>
+                <span>👁 3.2k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1579547621113-e4bb2a19bdd6?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Motion Brand Reveal</p>
+              <div class="design-meta">
+                <span>♥ 4.2k</span>
+                <span>👁 21k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Interior Design App</p>
+              <div class="design-meta">
+                <span>♥ 922</span>
+                <span>👁 5.5k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Finance Mobile App</p>
+              <div class="design-meta">
+                <span>♥ 1.8k</span>
+                <span>👁 10k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560472355-536de3962603?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Visual Identity</p>
+              <div class="design-meta">
+                <span>♥ 543</span>
+                <span>👁 2.8k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Logo Design System</p>
+              <div class="design-meta">
+                <span>♥ 2.0k</span>
+                <span>👁 11k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-card">
+          <div class="design-img-wrap">
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?w=600&h=450&fit=crop" alt="Design" loading="lazy"/>
+            <div class="design-hover">
+              <p class="design-proj-title">Design System</p>
+              <div class="design-meta">
+                <span>♥ 3.4k</span>
+                <span>👁 17k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories section-reveal">
+    <div class="container">
+      <h2 class="section-title">Browse by category</h2>
+      <div class="categories-grid">
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=400&fit=crop" alt="Web Design" loading="lazy"/>
+          <div class="cat-overlay"><span>Web Design</span></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Mobile Design" loading="lazy"/>
+          <div class="cat-overlay"><span>Mobile Design</span></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?w=600&h=400&fit=crop" alt="Product Design" loading="lazy"/>
+          <div class="cat-overlay"><span>Product Design</span></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop" alt="Illustration" loading="lazy"/>
+          <div class="cat-overlay"><span>Illustration</span></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1555421689-d68471e189f2?w=600&h=400&fit=crop" alt="Animation" loading="lazy"/>
+          <div class="cat-overlay"><span>Animation</span></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=600&h=400&fit=crop" alt="Typography" loading="lazy"/>
+          <div class="cat-overlay"><span>Typography</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section section-reveal">
+    <div class="container">
+      <div class="cta-box">
+        <h2 class="cta-title">Find your next designer today</h2>
+        <p class="cta-desc">Join millions of designers and businesses who use Dribbble to discover talent, share work, and build careers.</p>
+        <div class="cta-btns">
+          <a href="#" class="btn-primary">Get Started</a>
+          <a href="#" class="btn-outline">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="nav-logo" style="margin-bottom:12px;">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="16" fill="#EA4C89"/>
+              <path d="M16 4C9.373 4 4 9.373 4 16s5.373 12 12 12 12-5.373 12-12S22.627 4 16 4zm8.008 5.52a10.09 10.09 0 012.32 6.08c-.34-.07-3.74-.76-7.16-.33-.08-.18-.15-.37-.23-.55-.22-.52-.46-1.04-.71-1.55 3.78-1.54 5.5-3.76 5.78-3.65zM16 5.92c2.61 0 5.01.95 6.84 2.51-.24.27-1.8 2.33-5.44 3.71C15.65 9.2 13.8 6.8 13.52 6.44A10.12 10.12 0 0116 5.92zm-4.17.71c.27.35 2.09 2.76 3.88 6.58-4.89 1.3-9.21 1.28-9.66 1.27A10.1 10.1 0 0111.83 6.63zM5.91 16.01v-.27c.44.01 5.48.08 10.72-1.49.3.59.59 1.18.85 1.78-.13.04-.27.08-.4.12-5.42 1.75-8.3 6.53-8.55 6.97A10.09 10.09 0 015.91 16zm10.09 10.09c-2.4 0-4.62-.83-6.37-2.22.2-.41 2.5-4.87 8.47-6.93l.07-.02c1.52 3.95 2.14 7.26 2.3 8.17a10.08 10.08 0 01-4.47.99zm6.27-1.67c-.12-.71-.69-3.86-2.11-7.74 3.23-.52 6.06.33 6.42.44a10.13 10.13 0 01-4.31 7.3z" fill="white"/>
+            </svg>
+            <span class="logo-text">dribbble</span>
+          </div>
+          <p class="footer-tagline">The world's destination for design.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>For Designers</h4>
+          <ul>
+            <li><a href="#">Go Pro</a></li>
+            <li><a href="#">Explore Design Work</a></li>
+            <li><a href="#">Design Blog</a></li>
+            <li><a href="#">Overtime Podcast</a></li>
+            <li><a href="#">Playoffs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hire Designers</h4>
+          <ul>
+            <li><a href="#">Post a Job Opening</a></li>
+            <li><a href="#">Post a Freelance Project</a></li>
+            <li><a href="#">Search for Designers</a></li>
+            <li><a href="#">Get Design Quotes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Media Kit</a></li>
+            <li><a href="#">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Freelancer Resources</a></li>
+            <li><a href="#">Design Hiring Resources</a></li>
+            <li><a href="#">Design Portfolio Tips</a></li>
+            <li><a href="#">Design Career Tips</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Dribbble. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
